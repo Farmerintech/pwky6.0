@@ -1,0 +1,125 @@
+{
+  "matches": [
+    {
+      "id": 1,
+      "sport": "Football",
+      "stage": "group",
+      "home": "Elelu",
+      "away": "JCR",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "upcoming"
+    },
+    {
+      "id": 2,
+      "sport": "Football",
+      "stage": "group",
+      "home": "Elelu",
+      "away": "OBG",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "upcoming"
+    },
+    {
+      "id": 3,
+      "sport": "Football",
+      "stage": "group",
+      "home": "Elelu",
+      "away": "Olohungbebe",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "upcoming"
+    },
+    {
+      "id": 4,
+      "sport": "Football",
+      "stage": "group",
+      "home": "JCR",
+      "away": "OBG",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "upcoming"
+    },
+    {
+      "id": 5,
+      "sport": "Football",
+      "stage": "group",
+      "home": "JCR",
+      "away": "Olohungbebe",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "upcoming"
+    },
+    {
+      "id": 6,
+      "sport": "Football",
+      "stage": "group",
+      "home": "OBG",
+      "away": "Olohungbebe",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "upcoming"
+    },
+    {
+      "id": 7,
+      "sport": "Football",
+      "stage": "group",
+      "home": "FIK Engineering",
+      "away": "Jaji Autos",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "upcoming"
+    },
+    {
+      "id": 8,
+      "sport": "Football",
+      "stage": "group",
+      "home": "FIK Engineering",
+      "away": "Olesin",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "upcoming"
+    },
+    {
+      "id": 9,
+      "sport": "Football",
+      "stage": "group",
+      "home": "FIK Engineering",
+      "away": "Otukoko",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "upcoming"
+    },
+    {
+      "id": 10,
+      "sport": "Football",
+      "stage": "group",
+      "home": "Jaji Autos",
+      "away": "Olesin",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "upcoming"
+    },
+    {
+      "id": 11,
+      "sport": "Football",
+      "stage": "group",
+      "home": "Jaji Autos",
+      "away": "Otukoko",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "upcoming"
+    },
+    {
+      "id": 12,
+      "sport": "Football",
+      "stage": "group",
+      "home": "Olesin",
+      "away": "Otukoko",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "upcoming"
+    }
+  ],
+  "awards": {}
+}

@@ -1,0 +1,5 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth;scroll-padding-top:3rem}
+body{@apply bg-blue text-white;font-family:var(--font),sans-serif}
+.pitch{background:repeating-linear-gradient(90deg,#279A27 0 8%,#1F8A1F 8% 16%)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
