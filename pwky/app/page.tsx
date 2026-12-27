@@ -14,7 +14,10 @@ export default function Home() {
   return <MotionConfig reducedMotion="user"><main>
     <nav className="sticky top-0 z-30 border-b border-white/15 bg-navy/95 backdrop-blur">
       <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-x-4 px-4 py-2 text-sm font-bold">
-        <a href="#top" className="mr-auto text-lg font-extrabold text-sun">PWKY 6.0</a>
+        <a href="#top" aria-label="PWKY 6.0 home" className="mr-auto flex items-center gap-2 text-lg font-extrabold text-sun">
+          <img src="/icon.svg" alt="" className="h-10 w-10 rounded-full" />
+          <span>PWKY 6.0</span>
+        </a>
         <button type="button" aria-label="Menu" aria-expanded={menu} onClick={() => setMenu(!menu)} className="h-9 w-9 rounded-lg text-2xl sm:hidden">{menu ? "×" : "☰"}</button>
         <div className={`${menu ? "flex" : "hidden"} w-full flex-col py-1 sm:flex sm:w-auto sm:flex-row sm:gap-4 sm:py-0`}>
           {[["games","Games"],["teams","Teams"],["scores","Scores"],["winners","Winners"]].map(([id, label]) => <a key={id} href={`#${id}`} onClick={() => setMenu(false)} className="rounded-lg px-2 py-2 hover:bg-white/15 sm:py-1">{label}</a>)}

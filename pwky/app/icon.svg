@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">PWKY — Play With Kwara Youths</title>
+  <defs>
+    <path id="top-arc" d="M 92,256 A 164,164 0 0,1 420,256" />
+    <path id="bottom-arc" d="M 420,256 A 164,164 0 0,1 92,256" />
+  </defs>
+  <circle cx="256" cy="256" r="248" fill="#FFFF0A" />
+  <circle cx="256" cy="256" r="226" fill="#0B1A6B" stroke="#3151FB" stroke-width="10" />
+  <circle cx="256" cy="256" r="174" fill="none" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="2" />
+  <text fill="#FFFF0A" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="2.5">
+    <textPath href="#top-arc" startOffset="50%" text-anchor="middle">PLAY WITH KWARA</textPath>
+  </text>
+  <text fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2">
+    <textPath href="#bottom-arc" startOffset="50%" text-anchor="middle">YOUTH • SPORTS • UNITY</textPath>
+  </text>
+  <path d="M90 229h332v90H90z" fill="#3151FB" />
+  <text x="256" y="292" fill="#FFFF0A" font-family="Arial, sans-serif" font-size="74" font-weight="900" letter-spacing="-3" text-anchor="middle">PWKY</text>
+  <text x="256" y="354" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="4" text-anchor="middle">PLAY • CONNECT • COMPETE</text>
+  <circle cx="256" cy="397" r="8" fill="#FFFF0A" />
+</svg>
